@@ -1,0 +1,32 @@
+*{margin: 0; padding: 0;}
+/*header style*/
+header{padding: 20px 30px 20px 30px; background-color: black; color: white; position: sticky; display: flex; align-items: center;}
+#left{flex: 1; text-align: left;}
+#center{flex: 1; text-align: center;}
+#right{flex: 1; text-align: right;}
+#homelink{margin: 0px 15px 0px 0px;}
+header a{color: white; text-decoration: none;}
+header a:hover{color: #d3d3d3;}
+header div:hover{color:#d3d3d3;}
+
+/*body style*/
+body{background-color: #121212; padding: 30px;}
+.bodypart{margin: 20px 0px 20px 0px;}
+
+/*content style*/
+#content{color: white; text-align: center; padding: 20px 30px 20px 30px; background-color: #1e1e1e;}
+
+/*stuff in the content*/
+h1{margin: 0px 0px 15px 0px;}
+hr{color: white; text-decoration-thickness: 2px;}
+
+/*image style*/
+img{margin: 20px 0px 20px 0px; padding: 10px; border: 4px solid white;}
+
+/*text content style*/
+#textcontent{background-color: #2e2e2e; padding: 15px; text-align: justify; color: white;}
+#textcontent p{margin: 10px;}
+
+/*footer style*/
+footer{background-color: #d3d3d3; color: black; padding: 20px 30px 20px 30px; text-align: center;}
+footer a{text-decoration: none; color: #0000FF; margin: 20px;}
